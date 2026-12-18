@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local, not part of the project
+_backup_opencode/
+%SystemDrive%/
+.remember/
+.claude/
+
+# Results saved by the app
+obscura_*.txt
+obscura_*.md
+obscura_*.html
+obscura_*.json
+obscura_*.png
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Tool output
+.playwright-mcp/

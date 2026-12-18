@@ -1,0 +1,8 @@
+{
+  "port": 8765,
+  "output_directory": "",
+  "obscura_executable": "",
+  "proxy": "",
+  "timeout_seconds": 60,
+  "max_output_bytes": 16777216
+}
