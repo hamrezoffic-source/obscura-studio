@@ -54,6 +54,8 @@ python app.py
 
 Your browser opens at `http://127.0.0.1:8765`. On Windows you can also double-click `start.cmd`.
 
+On Linux or macOS, run `./start.sh` from the checkout with Python 3.10+ available as `python3`. Use `./start-demo.sh` to try the offline demo. Both scripts forward options, for example `./start-demo.sh --no-browser --port 9000`.
+
 **No Obscura yet?** Try the UI with built-in sample data:
 
 ```powershell
