@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        :root {
+            --bg-color: #1d1726;
+            --accent-color: #f0a43c;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            width: 512px;
+            height: 512px;
+            background-color: var(--bg-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .aperture {
+            width: 380px;
+            height: 380px;
+            position: relative;
+            background: var(--accent-color);
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        .blade {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-color);
+            clip-path: polygon(50% 50%, 100% 0, 100% 100%);
+            transform-origin: 50% 50%;
+        }
+        .blade:nth-child(1) { transform: rotate(0deg) translate(8%); }
+        .blade:nth-child(2) { transform: rotate(60deg) translate(8%); }
+        .blade:nth-child(3) { transform: rotate(120deg) translate(8%); }
+        .blade:nth-child(4) { transform: rotate(180deg) translate(8%); }
+        .blade:nth-child(5) { transform: rotate(240deg) translate(8%); }
+        .blade:nth-child(6) { transform: rotate(300deg) translate(8%); }
+    </style>
+</head>
+<body>
+    <div class="aperture">
+        <div class="blade"></div>
+        <div class="blade"></div>
+        <div class="blade"></div>
+        <div class="blade"></div>
+        <div class="blade"></div>
+        <div class="blade"></div>
+    </div>
+</body>
+</html>
