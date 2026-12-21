@@ -13,7 +13,7 @@ No terminal, no flags to remember.
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![UI](https://img.shields.io/badge/UI-Persian%20%2F%20RTL-f0a43c)
 
-![Obscura Studio screenshot](docs/screenshot.png)
+![Obscura Studio demo: paste a URL, click Get, see every link](docs/demo.gif)
 
 </div>
 
